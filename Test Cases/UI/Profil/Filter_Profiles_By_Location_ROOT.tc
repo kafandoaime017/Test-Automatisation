@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Filter_Profiles_By_Location_ROOT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c024fc3c-3d53-4be2-b99d-0d0d1d06e86b</testCaseGuid>
+</TestCaseEntity>
